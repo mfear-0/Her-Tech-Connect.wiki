@@ -6,3 +6,4 @@ This allows a user to then send messages to those users.
 
 <img width="356" alt="Screen Shot 2022-06-06 at 5 46 37 PM" src="https://user-images.githubusercontent.com/70731703/172264839-5a00aced-d593-4ed5-96be-441cd80a9bb5.png">
 
+The users' newest messages are displayed on the profile screen when you're logged in under the "Latest messages" section.
