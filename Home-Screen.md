@@ -1,4 +1,4 @@
-# Profile Overview
+# Home Screen Overview
 
 The home screen changes from the login screen once a user has logged in. The purpose of this screen is to shows the user a little bit of everything they're up to in the app. Since the app allows users to message other users, schedule events, and post shoutouts, the profile screen displays 2 of each of these as they relate to the user.
  
